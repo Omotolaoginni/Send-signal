@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--sys-typography-body-style-body-large-font-family), "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    /* Utilize background-color-l2 for a sleek look */
+    background-color: var(--sys-color-role-backhground-color-l2, #f9fafb);
+    color: var(--sys-color-role-neutral-color-role-on-surface, #111827);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 440px;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.login-card {
+    background: var(--sys-primitive-color-color-palette-neutral-color-neutral-100, #ffffff);
+    border-radius: 20px;
+    padding: 48px 40px;
+    box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--sys-color-role-neutral-color-role-surface-container-l1, #e5e7eb);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo-placeholder {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--sys-color-role-primary-color-role-primary-color), var(--sys-primitive-color-color-palette-tertiary-color-tertiary-40, #6366f1));
+    margin: 0 auto 24px;
+    box-shadow: 0 8px 16px -4px rgba(59, 130, 246, 0.3);
+}
+
+.login-title {
+    font-size: var(--sys-typography-headline-style-headline-medium-font-size, 28px);
+    font-weight: 600;
+    letter-spacing: var(--sys-typography-headline-style-headline-medium-letter-spacing, -0.5px);
+    margin-bottom: 8px;
+    color: var(--sys-primitive-color-color-palette-neutral-color-neutral-10, #111827);
+}
+
+.login-subtitle {
+    font-size: var(--sys-typography-body-style-body-medium-font-size, 15px);
+    color: var(--sys-color-role-neutral-color-role-surface-light-text, #6b7280);
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input-label {
+    font-size: var(--sys-typography-label-style-label-small-font-size, 14px);
+    font-weight: 500;
+    color: var(--sys-primitive-color-color-palette-neutral-color-neutral-20, #374151);
+}
+
+.forgot-password {
+    font-size: var(--sys-typography-label-style-label-small-font-size, 14px);
+    color: var(--sys-color-role-primary-color-role-primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.forgot-password:hover {
+    color: var(--sys-primitive-color-color-palette-primary-color-primary-50, #2563eb);
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: var(--sys-typography-body-style-body-medium-font-size, 15px);
+    border: 1px solid var(--sys-color-role-input-border-border-default, #d1d5db);
+    border-radius: 12px;
+    background-color: var(--sys-primitive-color-color-palette-neutral-color-neutral-100, #ffffff);
+    color: var(--sys-primitive-color-color-palette-neutral-color-neutral-10, #111827);
+    transition: all 0.25s ease;
+    outline: none;
+}
+
+.input-field::placeholder {
+    color: var(--sys-primitive-color-color-palette-neutral-color-neutral-70, #9ca3af);
+    font-size: var(--sys-typography-label-style-label-small-font-size, 11px);
+    font-family: var(--sys-typography-label-style-label-small-font-family, Inter);
+    font-weight: var(--sys-typography-label-style-label-small-font-weight, 500);
+    letter-spacing: var(--sys-typography-label-style-label-small-letter-spacing, -0.5px);
+    line-height: var(--sys-typography-label-style-label-small-line-height, 17.6px);
+}
+
+.input-field:hover {
+    border-color: var(--sys-color-role-input-border-border-subtle, #9ca3af);
+}
+
+.input-field:focus {
+    border-color: var(--sys-color-role-primary-color-role-primary-color);
+    box-shadow: 0 0 0 4px var(--sys-color-role-primary-color-role-primary-container, rgba(59, 130, 246, 0.15));
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--sys-color-role-primary-color-role-primary-color);
+    color: var(--sys-color-role-primary-color-role-on-primary, #ffffff);
+    font-size: var(--sys-typography-label-style-label-large-font-size, 16px);
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    margin-top: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary:hover {
+    background-color: var(--sys-primitive-color-color-palette-primary-color-primary-50, #2563eb);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px -4px rgba(59, 130, 246, 0.4);
+}
+
+.btn-primary:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 4px var(--sys-color-role-primary-color-role-primary-container), 0 6px 16px -4px rgba(59, 130, 246, 0.4);
+}
+
+.btn-primary:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 8px -2px rgba(59, 130, 246, 0.4);
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 24px 0;
+    color: var(--sys-color-role-neutral-color-role-surface-light-text, #6b7280);
+    font-size: var(--sys-typography-body-style-body-small-font-size, 13px);
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background-color: var(--sys-color-role-input-border-border-default, #e5e7eb);
+}
+
+.divider span {
+    padding: 0 16px;
+}
+
+.btn-secondary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--sys-color-role-input-border-border-default, #d1d5db);
+    border-radius: 12px;
+    background-color: transparent;
+    color: var(--sys-primitive-color-color-palette-neutral-color-neutral-20, #374151);
+    font-size: var(--sys-typography-label-style-label-large-font-size, 15px);
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background-color: var(--sys-color-role-neutral-color-role-surface-container-l2, #f3f4f6);
+    border-color: var(--sys-color-role-input-border-border-subtle, #9ca3af);
+}
+
+.btn-secondary:focus-visible {
+    outline: none;
+    border-color: var(--sys-color-role-primary-color-role-primary-color);
+    box-shadow: 0 0 0 4px var(--sys-color-role-primary-color-role-primary-container);
+}
+
+.signup-prompt {
+    text-align: center;
+    margin-top: 32px;
+    font-size: var(--sys-typography-body-style-body-medium-font-size, 14px);
+    color: var(--sys-color-role-neutral-color-role-surface-light-text, #6b7280);
+}
+
+.signup-link {
+    color: var(--sys-color-role-primary-color-role-primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.signup-link:hover {
+    color: var(--sys-primitive-color-color-palette-primary-color-primary-50, #2563eb);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Dark mode basic support */
+@media (prefers-color-scheme: dark) {
+    /* Since we're using CSS variables, real dark mode would involve overriding these variables on :root or body. 
+       This adds subtle improvements if the OS is in dark mode, although the variables generated above currently 
+       seem to point mostly to light values as defaults. */
+}

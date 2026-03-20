@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Send Signal</title>
+    <link rel="stylesheet" href="design-tokens.css">
+    <link rel="stylesheet" href="login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="login-header">
+                <div class="logo-placeholder"></div>
+                <h1 class="login-title">Welcome back</h1>
+                <p class="login-subtitle">Sign in to your Send Signal account</p>
+            </div>
+            
+            <form class="login-form">
+                <div class="input-group">
+                    <label for="email" class="input-label">Email address</label>
+                    <div class="input-wrapper">
+                        <input type="email" id="email" class="input-field" placeholder="name@company.com" required>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <div class="label-row">
+                        <label for="password" class="input-label">Password</label>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
+                    <div class="input-wrapper">
+                        <input type="password" id="password" class="input-field" placeholder="••••••••" required>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn-primary">
+                    <span>Sign in</span>
+                </button>
+            </form>
+            
+            <div class="divider">
+                <span>or continue with</span>
+            </div>
+            
+            <button type="button" class="btn-secondary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M22.56 12.25C22.56 11.47 22.49 10.73 22.36 10H12V14.26H17.92C17.66 15.63 16.88 16.8 15.71 17.58V20.33H19.28C21.36 18.42 22.56 15.6 22.56 12.25Z" fill="#4285F4"/>
+                    <path d="M12 23C14.97 23 17.46 22.02 19.28 20.33L15.71 17.58C14.72 18.24 13.46 18.64 12 18.64C9.17 18.64 6.78 16.73 5.92 14.17H2.23V17.03C4.05 20.64 7.72 23 12 23Z" fill="#34A853"/>
+                    <path d="M5.92 14.17C5.7 13.51 5.58 12.77 5.58 12C5.58 11.23 5.7 10.49 5.92 9.83V6.97H2.23C1.48 8.46 1.05 10.18 1.05 12C1.05 13.82 1.48 15.54 2.23 17.03L5.92 14.17Z" fill="#FBBC05"/>
+                    <path d="M12 5.36C13.62 5.36 15.06 5.92 16.2 7.02L19.35 3.87C17.46 2.11 14.97 1 12 1C7.72 1 4.05 3.36 2.23 6.97L5.92 9.83C6.78 7.27 9.17 5.36 12 5.36Z" fill="#EA4335"/>
+                </svg>
+                <span>Google</span>
+            </button>
+            
+            <p class="signup-prompt">
+                Don't have an account? <a href="#" class="signup-link">Sign up</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

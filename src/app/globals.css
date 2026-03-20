@@ -1,26 +1,25 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/* Disable Tailwind default colors and typography logic in favor of our tokens */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-*: initial;
+  /* Retain only spacing, border-radius, shadows, etc. */
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--sys-color-role-neutral-color-role-surface-container-l2);
+  color: var(--sys-color-role-neutral-color-role-on-surface);
+  font-family: var(--sys-typography-body-style-body-medium-font-family, "Inter", sans-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ensure empty states and links inherit correctly */
+a {
+  color: var(--sys-color-role-primary-color-role-primary-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
 }
